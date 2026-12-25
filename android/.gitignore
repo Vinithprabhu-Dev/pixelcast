@@ -1,0 +1,3 @@
+# the signing password never belongs in the tree; set PIXELCAST_STORE_PASSWORD and
+# PIXELCAST_KEY_PASSWORD in the environment (see keystore.properties.example)
+keystore.properties
